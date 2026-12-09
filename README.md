@@ -405,6 +405,7 @@ Even more queries can be found [here](https://colab.research.google.com/github/R
 
 ## Version 3.1.2
 - Fix detection of dataframes with nullable numeric types.
+- Optimized Native Spark SQL detection and a few bugfixes. 
 
 ## Version 3.1.1
 
